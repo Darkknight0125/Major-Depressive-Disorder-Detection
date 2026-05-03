@@ -1,0 +1,9 @@
+EEG_3channels_resting_lanzhou_2015/
+EEG_128channels_ERP_lanzhou_2015/
+EEG_128channels_resting_lanzhou_2015/
+processed_data/
+saved_models/
+Prior/modma__128rest_processed/
+venv/
+venv311/
+__pycache__/

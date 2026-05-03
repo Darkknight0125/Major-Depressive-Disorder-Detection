@@ -1,0 +1,8 @@
+=== SANITY CHECKS ===
+Example shape: (299, 129, 500)
+Channels: 129
+Time steps: 500
+Total NaNs: 0
+Zero channels in sample: 1
+Label Distribution: {np.int64(0): np.int64(29), np.int64(1): np.int64(22)}
+Avg windows per subject: 301.6470588235294
